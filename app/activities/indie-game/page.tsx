@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
-import { ArrowLeft, ArrowUpRight } from 'lucide-react';
+import { X, ArrowUpRight } from 'lucide-react';
 
 export default function SignupPage() {
   async function registerUser(formData: FormData) {
@@ -21,14 +21,14 @@ export default function SignupPage() {
       <div className="w-full max-w-[430px] bg-[#F2F1EE] text-[#1A1A1A] flex flex-col justify-between min-h-screen shadow-2xl">
         {/* Bovenste gedeelte */}
         <div className="px-6 pt-5 pb-8 space-y-6">
-          {/* Topbalk (zelfde uitlijning als activiteitenpagina) */}
+          {/* Topbalk met kruisje en AANMELDEN-badge */}
           <div className="flex items-center justify-between">
             <Link
               href="/activities"
-              aria-label="Terug"
+              aria-label="Sluiten"
               className="w-10 h-10 rounded-full bg-white text-[#1A1A1A] flex items-center justify-center shadow-sm hover:bg-neutral-100 transition"
             >
-              <ArrowLeft className="w-[18px] h-[18px]" strokeWidth={2.2} />
+              <X className="w-[18px] h-[18px]" strokeWidth={2.2} />
             </Link>
 
             <span className="bg-[#EB5514] text-[#1A1A1A] text-xs font-bold tracking-wider uppercase px-5 py-2.5 rounded-full">
@@ -46,7 +46,7 @@ export default function SignupPage() {
             </p>
           </div>
 
-          {/* Formulierkaart (zelfde kaartstijl als activiteitenpagina) */}
+          {/* Formulierkaart */}
           <form id="signup-form" action={registerUser} className="space-y-6">
             <div className="bg-white rounded-2xl px-5 py-5 space-y-4 shadow-[0_1px_2px_rgba(0,0,0,0.03)]">
               <div>
@@ -84,7 +84,7 @@ export default function SignupPage() {
               </div>
             </div>
 
-            {/* Callout-box (identiek aan activiteitenpagina) */}
+            {/* Callout-box */}
             <div className="bg-[#F9D8C7] rounded-2xl px-5 py-4">
               <p className="font-bold text-[15px] text-[#1A1A1A]">
                 Geen ervaring nodig.

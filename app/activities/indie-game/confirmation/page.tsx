@@ -15,24 +15,9 @@ function ConfirmationContent() {
     <div className="min-h-screen bg-[#1F1F1F] flex justify-center">
       <div className="w-full max-w-[430px] bg-[#F2F1EE] text-[#1A1A1A] min-h-screen shadow-2xl relative pb-28">
         {/* Bovenste gedeelte */}
-        <div className="px-6 pt-5 pb-6 space-y-6">
-          {/* Topbalk */}
-          <div className="flex items-center justify-between">
-            <Link
-              href="/activities"
-              aria-label="Terug naar activiteit"
-              className="w-10 h-10 rounded-full bg-white text-[#1A1A1A] flex items-center justify-center shadow-sm hover:bg-neutral-100 transition"
-            >
-              <ArrowLeft className="w-[18px] h-[18px]" strokeWidth={2.2} />
-            </Link>
-
-            <span className="bg-[#EB5514] text-[#1A1A1A] text-xs font-bold tracking-wider uppercase px-5 py-2.5 rounded-full">
-              BEVESTIGD
-            </span>
-          </div>
-
+        <div className="px-6 pt-8 pb-6 space-y-6">
           {/* Titel en subtitel */}
-          <div className="pt-1">
+          <div>
             <h1 className="text-[32px] font-extrabold leading-[1.12] tracking-tight text-[#1A1A1A]">
               Je staat op de lijst, {name}
             </h1>
