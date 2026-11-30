@@ -18,9 +18,9 @@ export default function SignupPage() {
 
   return (
     <div className="min-h-screen bg-[#1F1F1F] flex justify-center">
-      <div className="w-full max-w-[430px] bg-[#F2F1EE] text-[#1A1A1A] flex flex-col justify-between min-h-screen shadow-2xl">
+      <div className="w-full max-w-[430px] bg-[#F2F1EE] text-[#1A1A1A] min-h-screen shadow-2xl relative pb-28">
         {/* Bovenste gedeelte */}
-        <div className="px-6 pt-5 pb-8 space-y-6">
+        <div className="px-6 pt-5 pb-6 space-y-6">
           {/* Topbalk met kruisje en AANMELDEN-badge */}
           <div className="flex items-center justify-between">
             <Link
@@ -96,8 +96,8 @@ export default function SignupPage() {
           </form>
         </div>
 
-        {/* Onderste actiebalk */}
-        <div className="bg-[#1F1F1F] px-5 py-4">
+        {/* Vaste onderste actiebalk */}
+        <div className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] z-50 bg-[#1F1F1F] px-5 py-4 shadow-[0_-4px_20px_rgba(0,0,0,0.18)]">
           <button
             type="submit"
             form="signup-form"
