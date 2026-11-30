@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { QRCodeSVG } from 'qrcode.react';
-import { ArrowLeft, CheckCircle2 } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
 import { Suspense } from 'react';
 
 function ConfirmationContent() {
@@ -14,7 +14,7 @@ function ConfirmationContent() {
   return (
     <div className="min-h-screen bg-[#1F1F1F] flex justify-center">
       <div className="w-full max-w-[430px] bg-[#F2F1EE] text-[#1A1A1A] min-h-screen shadow-2xl relative pb-28">
-        {/* Bovenste gedeelte (linksboven uitgelijnd, zelfde opbouw als rest) */}
+        {/* Bovenste gedeelte */}
         <div className="px-6 pt-5 pb-6 space-y-6">
           {/* Topbalk */}
           <div className="flex items-center justify-between">
@@ -33,10 +33,6 @@ function ConfirmationContent() {
 
           {/* Titel en subtitel */}
           <div className="pt-1">
-            <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#EB5514] mb-2">
-              <CheckCircle2 className="w-4 h-4" strokeWidth={2.4} />
-              <span>Aanmelding geslaagd</span>
-            </div>
             <h1 className="text-[32px] font-extrabold leading-[1.12] tracking-tight text-[#1A1A1A]">
               Je staat op de lijst, {name}
             </h1>
@@ -45,52 +41,41 @@ function ConfirmationContent() {
             </p>
           </div>
 
-          {/* Infokaart (zelfde als op activiteitenpagina) */}
-          <div className="bg-white rounded-2xl px-5 py-4 grid grid-cols-3 gap-2 shadow-[0_1px_2px_rgba(0,0,0,0.03)]">
-            <div>
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-[#6E6D6A]">
-                WOENSDAG
-              </p>
-              <p className="text-[18px] font-bold text-[#1A1A1A] mt-0.5">18:00</p>
+          {/* Strakke Toegangsbewijs QR-kaart */}
+          <div className="bg-white rounded-3xl p-7 shadow-[0_1px_2px_rgba(0,0,0,0.03)] flex flex-col items-center text-center">
+            <div className="flex items-center justify-between w-full mb-5">
+              <span className="text-[11px] font-semibold uppercase tracking-wider text-[#6E6D6A]">
+                TOEGANGSBEWIJS
+              </span>
+              <span className="font-mono text-xs font-bold bg-[#F2F1EE] text-[#1A1A1A] px-2.5 py-1 rounded-full">
+                #{ticket}
+              </span>
             </div>
-            <div>
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-[#6E6D6A]">
-                LOCATIE
-              </p>
-              <p className="text-[18px] font-bold text-[#1A1A1A] mt-0.5">Game Lab</p>
-            </div>
-            <div>
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-[#6E6D6A]">
-                TICKET
-              </p>
-              <p className="text-[18px] font-bold text-[#1A1A1A] mt-0.5">#{ticket}</p>
-            </div>
-          </div>
 
-          {/* Toegangsbewijs QR-kaart */}
-          <div className="bg-white rounded-2xl p-6 shadow-[0_1px_2px_rgba(0,0,0,0.03)] flex flex-col items-center text-center space-y-3">
-            <p className="text-[11px] font-semibold uppercase tracking-wider text-[#6E6D6A]">
-              JOUW TOEGANGSBEWIJS
-            </p>
-            <div className="p-3 bg-[#F2F1EE] rounded-2xl">
+            <div className="p-4 bg-white rounded-2xl border border-[#EAE8E3]">
               <QRCodeSVG
                 value={`INDIE-GAME:${ticket}`}
-                size={165}
-                bgColor="#F2F1EE"
+                size={180}
+                level="M"
+                bgColor="#FFFFFF"
                 fgColor="#1A1A1A"
               />
             </div>
-            <p className="text-xs font-medium text-[#575653]">
-              Bouw je eerste indie game • {name}
+
+            <p className="text-sm font-bold text-[#1A1A1A] mt-5">
+              Bouw je eerste indie game
+            </p>
+            <p className="text-xs text-[#6E6D6A] mt-0.5">
+              {name}
             </p>
           </div>
 
-          {/* Callout-box (identiek aan rest van de app) */}
+          {/* Reminder callout-box */}
           <div className="bg-[#F9D8C7] rounded-2xl px-5 py-4">
             <p className="font-bold text-[15px] text-[#1A1A1A]">
               Vergeet je laptop niet.
             </p>
-          <p className="text-[14px] text-[#3D3A38] mt-1">
+            <p className="text-[14px] text-[#3D3A38] mt-1">
               Neem je laptop en oplader mee. Wij zorgen voor de rest.
             </p>
           </div>
