@@ -12,10 +12,10 @@ function ConfirmationContent() {
   const ticket = searchParams.get('ticket') || 'GAME01';
 
   return (
-    <div className="min-h-screen bg-[#1F1F1F] flex justify-center">
-      <div className="w-full max-w-[430px] bg-[#F2F1EE] text-[#1A1A1A] min-h-screen shadow-2xl relative pb-28">
+    <div className="min-h-[100dvh] bg-[#1F1F1F] flex justify-center">
+      <div className="w-full max-w-[430px] bg-[#F2F1EE] text-[#1A1A1A] min-h-[100dvh] flex flex-col justify-between shadow-2xl relative">
         {/* Bovenste gedeelte */}
-        <div className="px-6 pt-8 pb-6 space-y-6">
+        <div className="px-6 pt-8 pb-24 space-y-6">
           {/* Titel en subtitel */}
           <div>
             <h1 className="text-[32px] font-extrabold leading-[1.12] tracking-tight text-[#1A1A1A]">
@@ -83,7 +83,7 @@ function ConfirmationContent() {
 
 export default function ConfirmationPage() {
   return (
-    <Suspense fallback={<div className="min-h-screen bg-[#1F1F1F] flex items-center justify-center text-white">Laden...</div>}>
+    <Suspense fallback={<div className="min-h-[100dvh] bg-[#1F1F1F] flex items-center justify-center text-white">Laden...</div>}>
       <ConfirmationContent />
     </Suspense>
   );

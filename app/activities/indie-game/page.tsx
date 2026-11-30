@@ -17,10 +17,10 @@ export default function SignupPage() {
   }
 
   return (
-    <div className="min-h-screen bg-[#1F1F1F] flex justify-center">
-      <div className="w-full max-w-[430px] bg-[#F2F1EE] text-[#1A1A1A] min-h-screen shadow-2xl relative pb-28">
+    <div className="min-h-[100dvh] bg-[#1F1F1F] flex justify-center">
+      <div className="w-full max-w-[430px] bg-[#F2F1EE] text-[#1A1A1A] min-h-[100dvh] flex flex-col justify-between shadow-2xl relative">
         {/* Bovenste gedeelte */}
-        <div className="px-6 pt-5 pb-6 space-y-6">
+        <div className="px-6 pt-5 pb-24 space-y-6">
           {/* Topbalk met kruisje en AANMELDEN-badge */}
           <div className="flex items-center justify-between">
             <Link
