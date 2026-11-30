@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
+import { ArrowLeft, ArrowUpRight } from 'lucide-react';
 
 export default function SignupPage() {
   async function registerUser(formData: FormData) {
@@ -20,30 +21,18 @@ export default function SignupPage() {
       <div className="w-full max-w-[430px] bg-[#F2F1EE] text-[#1A1A1A] flex flex-col justify-between min-h-screen shadow-2xl">
         {/* Bovenste gedeelte */}
         <div className="px-6 pt-6 pb-8 space-y-6">
-          {/* Topbalk met terugknop en badge */}
+          {/* Topbalk met Lucide-terugknop en AANMELDEN-badge */}
           <div className="flex items-center justify-between">
             <Link
               href="/activities"
               aria-label="Terug"
               className="w-10 h-10 rounded-full bg-white text-[#1A1A1A] flex items-center justify-center shadow-sm hover:bg-neutral-100 transition"
             >
-              <svg
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <path d="M19 12H5" />
-                <path d="m12 19-7-7 7-7" />
-              </svg>
+              <ArrowLeft className="w-[18px] h-[18px]" strokeWidth={2.2} />
             </Link>
 
             <span className="bg-[#EB5514] text-[#1A1A1A] text-xs font-bold tracking-wider uppercase px-5 py-2.5 rounded-full">
-              WORKSHOP
+              AANMELDEN
             </span>
           </div>
 
@@ -54,29 +43,7 @@ export default function SignupPage() {
             </h1>
             <p className="mt-2.5 text-[15px] leading-relaxed text-[#575653]">
               Bouw je eerste indie game • Laat je gegevens achter om je plek te reserveren.
-            </p>
-          </div>
-
-          {/* Witte samenvattingskaart (zelfde stijl als hoofdscherm) */}
-          <div className="bg-white rounded-2xl px-5 py-4 grid grid-cols-3 gap-2 shadow-[0_1px_2px_rgba(0,0,0,0.03)]">
-            <div>
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-[#6E6D6A]">
-                WOENSDAG
-              </p>
-              <p className="text-[17px] font-bold text-[#1A1A1A] mt-0.5">18:00</p>
-            </div>
-            <div>
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-[#6E6D6A]">
-                LOCATIE
-              </p>
-              <p className="text-[17px] font-bold text-[#1A1A1A] mt-0.5">Game Lab</p>
-            </div>
-            <div>
-              <p className="text11px] font-semibold uppercase tracking-wider text-[#6E6D6A]">
-                PRIJS
-              </p>
-              <p className="text-[17px] font-bold text-[#1A1A1A] mt-0.5">Gratis</p>
-            </div>
+          </p>
           </div>
 
           {/* Formulier */}
@@ -137,7 +104,7 @@ export default function SignupPage() {
             className="w-full bg-[#EB5514] hover:bg-[#d94b0e] text-[#1A1A1A] font-bold text-[16px] py-3.5 px-5 rounded-2xl flex items-center justify-center gap-2 transition cursor-pointer"
           >
             <span>Bevestig aanmelding</span>
-            <span aria-hidden="true" className="text-sm">↗</span>
+            <ArrowUpRight className="w-[18px] h-[18px]" strokeWidth={2.2} />
           </button>
         </div>
       </div>
