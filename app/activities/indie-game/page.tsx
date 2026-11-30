@@ -20,8 +20,8 @@ export default function SignupPage() {
     <div className="min-h-screen bg-[#1F1F1F] flex justify-center">
       <div className="w-full max-w-[430px] bg-[#F2F1EE] text-[#1A1A1A] flex flex-col justify-between min-h-screen shadow-2xl">
         {/* Bovenste gedeelte */}
-        <div className="px-6 pt-6 pb-8 space-y-6">
-          {/* Topbalk met Lucide-terugknop en AANMELDEN-badge */}
+        <div className="px-6 pt-5 pb-8 space-y-6">
+          {/* Topbalk (zelfde uitlijning als activiteitenpagina) */}
           <div className="flex items-center justify-between">
             <Link
               href="/activities"
@@ -36,19 +36,19 @@ export default function SignupPage() {
             </span>
           </div>
 
-          {/* Titel en subtitel */}
-          <div>
+          {/* Titel en enkele beschrijvende zin */}
+          <div className="pt-1">
             <h1 className="text-[32px] font-extrabold leading-[1.12] tracking-tight text-[#1A1A1A]">
               Meld je aan
             </h1>
-            <p className="mt-2.5 text-[15px] leading-relaxed text-[#575653]">
-              Bouw je eerste indie game • Laat je gegevens achter om je plek te reserveren.
-          </p>
+            <p className="mt-3 text-[15px] leading-relaxed text-[#575653]">
+              Laat je gegevens achter om je plek voor deze workshop te reserveren.
+            </p>
           </div>
 
-          {/* Formulier */}
-          <form id="signup-form" action={registerUser} className="space-y-4">
-            <div className="bg-white rounded-2xl p-5 space-y-4 shadow-[0_1px_2px_rgba(0,0,0,0.03)]">
+          {/* Formulierkaart (zelfde kaartstijl als activiteitenpagina) */}
+          <form id="signup-form" action={registerUser} className="space-y-6">
+            <div className="bg-white rounded-2xl px-5 py-5 space-y-4 shadow-[0_1px_2px_rgba(0,0,0,0.03)]">
               <div>
                 <label
                   htmlFor="name"
@@ -84,7 +84,7 @@ export default function SignupPage() {
               </div>
             </div>
 
-            {/* Perzikkleurige callout-box */}
+            {/* Callout-box (identiek aan activiteitenpagina) */}
             <div className="bg-[#F9D8C7] rounded-2xl px-5 py-4">
               <p className="font-bold text-[15px] text-[#1A1A1A]">
                 Geen ervaring nodig.
@@ -96,7 +96,7 @@ export default function SignupPage() {
           </form>
         </div>
 
-        {/* Onderste balk met verzendknop */}
+        {/* Onderste actiebalk */}
         <div className="bg-[#1F1F1F] px-5 py-4">
           <button
             type="submit"
